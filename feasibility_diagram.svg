@@ -1,0 +1,99 @@
+<svg width="680" height="430" viewBox="0 0 680 430" xmlns="http://www.w3.org/2000/svg" style="font-family: Arial, sans-serif; background: white;">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+    <path d="M2 1L8 5L2 9" fill="none" stroke="#888780" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </marker>
+</defs>
+
+<!-- ── Background quadrant fills ── -->
+<rect x="60" y="40"  width="220" height="170" fill="#F7C1C1" opacity="0.6"/>
+<rect x="280" y="40"  width="160" height="170" fill="#F7C1C1" opacity="0.6"/>
+<rect x="280" y="210" width="160" height="140" fill="#F7C1C1" opacity="0.6"/>
+<rect x="60" y="210" width="220" height="140" fill="#C0DD97" opacity="0.75"/>
+
+<!-- ── Axes ── -->
+<line x1="60" y1="370" x2="460" y2="370" stroke="#888780" stroke-width="1" marker-end="url(#arrow)"/>
+<line x1="60" y1="370" x2="60"  y2="25"  stroke="#888780" stroke-width="1" marker-end="url(#arrow)"/>
+<text x="466" y="374" font-size="12" fill="#888780">Weight</text>
+<text x="64"  y="20"  font-size="12" fill="#888780">Volume</text>
+
+<!-- ── Constraint boundary lines ── -->
+<line x1="280" y1="370" x2="280" y2="25"  stroke="#A32D2D" stroke-width="1.5" stroke-dasharray="6 3"/>
+<line x1="60"  y1="210" x2="460" y2="210" stroke="#185FA5" stroke-width="1.5" stroke-dasharray="6 3"/>
+
+<!-- ── Axis tick labels ── -->
+<line x1="280" y1="367" x2="280" y2="373" stroke="#888780" stroke-width="1"/>
+<text x="280" y="386" font-size="12" text-anchor="middle" fill="#888780">W_cap</text>
+<line x1="57"  y1="210" x2="63"  y2="210" stroke="#888780" stroke-width="1"/>
+<text x="54" y="214" font-size="12" text-anchor="end" fill="#888780">V_cap</text>
+
+<!-- ── Boundary line labels ── -->
+<text x="284" y="38" font-size="12" fill="#A32D2D">weight limit</text>
+<text x="64"  y="204" font-size="12" fill="#185FA5">volume limit</text>
+
+<!-- ── Quadrant labels ── -->
+<text x="170" y="105" font-size="14" font-weight="500" text-anchor="middle" fill="#791F1F">Invalid</text>
+<text x="170" y="122" font-size="12" text-anchor="middle" fill="#791F1F">volume &gt; cap</text>
+
+<text x="360" y="105" font-size="14" font-weight="500" text-anchor="middle" fill="#791F1F">Invalid</text>
+<text x="360" y="122" font-size="12" text-anchor="middle" fill="#791F1F">both &gt; cap</text>
+
+<text x="360" y="280" font-size="14" font-weight="500" text-anchor="middle" fill="#791F1F">Invalid</text>
+<text x="360" y="297" font-size="12" text-anchor="middle" fill="#791F1F">weight &gt; cap</text>
+
+<text x="170" y="268" font-size="14" font-weight="500" text-anchor="middle" fill="#3B6D11">Feasible</text>
+<text x="170" y="285" font-size="12" text-anchor="middle" fill="#3B6D11">weight ≤ cap</text>
+<text x="170" y="301" font-size="12" text-anchor="middle" fill="#3B6D11">volume ≤ cap</text>
+
+<!-- ── Invalid population dots ── -->
+<circle cx="130" cy="80"  r="5" fill="#E24B4A" opacity="0.85"/>
+<circle cx="190" cy="130" r="5" fill="#E24B4A" opacity="0.85"/>
+<circle cx="95"  cy="170" r="5" fill="#E24B4A" opacity="0.85"/>
+<circle cx="230" cy="65"  r="5" fill="#E24B4A" opacity="0.85"/>
+<circle cx="320" cy="75"  r="5" fill="#E24B4A" opacity="0.85"/>
+<circle cx="390" cy="140" r="5" fill="#E24B4A" opacity="0.85"/>
+<circle cx="355" cy="175" r="5" fill="#E24B4A" opacity="0.85"/>
+<circle cx="330" cy="260" r="5" fill="#E24B4A" opacity="0.85"/>
+<circle cx="400" cy="320" r="5" fill="#E24B4A" opacity="0.85"/>
+<circle cx="310" cy="345" r="5" fill="#E24B4A" opacity="0.85"/>
+
+<!-- ── Feasible population dots ── -->
+<circle cx="100" cy="340" r="5" fill="#1D9E75" opacity="0.9"/>
+<circle cx="140" cy="310" r="5" fill="#1D9E75" opacity="0.9"/>
+<circle cx="175" cy="355" r="5" fill="#1D9E75" opacity="0.9"/>
+<circle cx="215" cy="335" r="5" fill="#1D9E75" opacity="0.9"/>
+<circle cx="115" cy="255" r="5" fill="#1D9E75" opacity="0.9"/>
+<circle cx="200" cy="240" r="5" fill="#1D9E75" opacity="0.9"/>
+<circle cx="250" cy="305" r="5" fill="#1D9E75" opacity="0.9"/>
+
+<!-- ── Best solution ── -->
+<circle cx="255" cy="225" r="9"  fill="none" stroke="#BA7517" stroke-width="2.5"/>
+<circle cx="255" cy="225" r="4"  fill="#BA7517"/>
+<text x="255" y="214" font-size="12" text-anchor="middle" fill="#BA7517">best</text>
+
+<!-- ── Info card ── -->
+<rect x="490" y="40" width="172" height="300" rx="8" fill="#F1EFE8" stroke="#D3D1C7" stroke-width="0.5"/>
+<text x="576" y="66"  font-size="14" font-weight="500" text-anchor="middle" fill="#2C2C2A">Hard invalidity</text>
+<text x="576" y="85"  font-size="12" text-anchor="middle" fill="#5F5E5A">All three red zones</text>
+<text x="576" y="101" font-size="12" text-anchor="middle" fill="#5F5E5A">receive the same</text>
+<text x="576" y="117" font-size="12" text-anchor="middle" fill="#5F5E5A">flat fitness penalty</text>
+<rect x="504" y="132" width="144" height="30" rx="4" fill="#F7C1C1" opacity="0.75"/>
+<text x="576" y="151" font-size="12" text-anchor="middle" fill="#791F1F">weight &gt; cap only</text>
+<rect x="504" y="170" width="144" height="30" rx="4" fill="#F7C1C1" opacity="0.75"/>
+<text x="576" y="189" font-size="12" text-anchor="middle" fill="#791F1F">volume &gt; cap only</text>
+<rect x="504" y="208" width="144" height="30" rx="4" fill="#F7C1C1" opacity="0.75"/>
+<text x="576" y="227" font-size="12" text-anchor="middle" fill="#791F1F">both &gt; cap</text>
+<text x="576" y="260" font-size="12" text-anchor="middle" fill="#5F5E5A">fitness = −PENALTY</text>
+<text x="576" y="276" font-size="12" text-anchor="middle" fill="#5F5E5A">for all three</text>
+<rect x="504" y="292" width="144" height="30" rx="4" fill="#C0DD97" opacity="0.8"/>
+<text x="576" y="311" font-size="12" text-anchor="middle" fill="#3B6D11">feasible → total value</text>
+
+<!-- ── Legend ── -->
+<circle cx="72"  cy="414" r="5" fill="#E24B4A" opacity="0.85"/>
+<text x="82"  y="418" font-size="12" fill="#5F5E5A">Invalid (flat penalty)</text>
+<circle cx="220" cy="414" r="5" fill="#1D9E75" opacity="0.9"/>
+<text x="230" y="418" font-size="12" fill="#5F5E5A">Feasible</text>
+<circle cx="316" cy="414" r="5" fill="none" stroke="#BA7517" stroke-width="2"/>
+<circle cx="316" cy="414" r="2.5" fill="#BA7517"/>
+<text x="326" y="418" font-size="12" fill="#5F5E5A">Best solution</text>
+</svg>
